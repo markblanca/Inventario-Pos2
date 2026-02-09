@@ -1,0 +1,7 @@
+{
+  "name": "Gestor Pro Negocio",
+  "description": "Un sistema integral de gestión para negocios de productos personalizados y servicios, con control de inventario, facturación y cierres de caja diarios.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
